@@ -2,10 +2,10 @@
 Project status: In development
 
 ## Overview
-The aim of this project is to design and implement an automated protection system for web applications focused on preventing malicious requests from reaching the backend application. 
+This project aims to design and implement an automated protection system for web applications that prevents malicious requests from reaching the backend application. 
 
 ## Problem Statement
-As 2027 approaches, the influx of cyberattacks makes it clear that the question is no longer about whether cyberattacks are going to become increasingly automated and AI-assisted, but whether enterprises are prepared to defend against them at scale.
+As 2027 approaches, the influx of cyberattacks makes it clear that the question is no longer whether cyberattacks will become increasingly automated and AI-assisted, but whether enterprises are prepared to defend against them at scale.
 
 Relying solely on Security Operational Controls will leave organizations exposed to attacks that could otherwise be prevented. I believe a layered approach to defending applications is essential, where automated preventative controls serve as the first line of defence, mitigating threats before human intervention becomes necessary
 
