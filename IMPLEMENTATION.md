@@ -11,7 +11,7 @@ A VM lab environment was created to develop and test ThreatGate independently of
 ## 2. Secure Shell (SSH) Configuration
 SSH was configured to enable remote access to Ubuntu Server over an encrypted connection, eliminating the need to interact with the VM console during routine development directly.
 
-## Key-Based Authentication
+### Key-Based Authentication
 Public-key authentication was configured as a more secure alternative to conventional password-based authentication. 
 - The public key was installed on Ubuntu Server to authorize remote access.
 - The corresponding private key was retained on the host machine. 
@@ -19,7 +19,7 @@ Public-key authentication was configured as a more secure alternative to convent
 
 This authentication reduces exposure to password-guessing and brute-force attacks when password-based authentication is disabled. 
 
-## SSH Server Hardening
+### SSH Server Hardening
 The SSH daemon configuration (sshd_config) was modified to disable password authentication in favour of key-based authentication, reducing exposure to brute-force attacks and unauthorized access to the server. 
 
 The server was rebooted to verify that the configuration persisted and key-based authentication remained functional.
