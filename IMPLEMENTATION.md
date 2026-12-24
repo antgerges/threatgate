@@ -1,4 +1,4 @@
-## Deployment of ThreatGate
+# Development of ThreatGate
 
 ## 1. Setting up the lab environment 
 A VM lab environment was created to develop and test ThreatGate independently of the operating system. The following were used to set up the environment:
@@ -11,7 +11,7 @@ A VM lab environment was created to develop and test ThreatGate independently of
 ## 2. Secure Shell (SSH) Configuration
 SSH was configured to enable remote access to Ubuntu Server over an encrypted connection, eliminating the need to interact with the VM console during routine development directly.
 
-# Key-Based Authentication
+## Key-Based Authentication
 Public-key authentication was configured as a more secure alternative to conventional password-based authentication. 
 - The public key was installed on Ubuntu Server to authorize remote access.
 - The corresponding private key was retained on the host machine. 
