@@ -28,4 +28,4 @@ Various tools will be used, such as Linux for the operating system, Nginx for th
 This repository will document Threatgate's development process, including technical research, architectural decisions, configurations, testing results, challenges, and lessons learned.
 
 ## Disclaimer
-This project is intended for education and defensive cybersecurity purposes. The use of generative AI is used selectively as a learning tool, with an emphasis on developing independent technical understand and practical skills.  
+This project is intended for education and defensive cybersecurity purposes. 
